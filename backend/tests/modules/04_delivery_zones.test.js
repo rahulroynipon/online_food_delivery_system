@@ -1,14 +1,3 @@
-/**
- * API Test Module: Delivery Zones Coverage (POST / GET /api/v1/delivery-zones)
- * 
- * Uses Supertest to send REAL HTTP requests to the Express application:
- *   request(app).get('/api/v1/delivery-zones')
- *   request(app).post('/api/v1/delivery-zones').send(...)
- * 
- * Run entire file: node tests/modules/04_delivery_zones.test.js
- * Or run single fn: node tests/modules/04_delivery_zones.test.js testCase3
- */
-
 import request from 'supertest';
 import app from '../../src/app.js';
 import { assertEqual, recordResult, executeTestCases } from '../helpers/testUtils.js';

@@ -1,13 +1,3 @@
-/**
- * API Test Module: Payment Gateway (POST /api/v1/payments/sslcommerz/init)
- * 
- * Uses Supertest to send REAL HTTP requests to the Express application:
- *   request(app).post('/api/v1/payments/sslcommerz/init').send(...)
- * 
- * Run entire file: node tests/modules/09_payments.test.js
- * Or run single fn: node tests/modules/09_payments.test.js testCase1
- */
-
 import request from 'supertest';
 import app from '../../src/app.js';
 import { assertEqual, recordResult, executeTestCases } from '../helpers/testUtils.js';

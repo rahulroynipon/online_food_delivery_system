@@ -1,13 +1,3 @@
-/**
- * API Test Module: Order Status Lifecycle (PUT /api/v1/orders/:id/status)
- * 
- * Uses Supertest to send REAL HTTP requests to the Express application:
- *   request(app).put('/api/v1/orders/1/status').send(...)
- * 
- * Run entire file: node tests/modules/08_order_status.test.js
- * Or run single fn: node tests/modules/08_order_status.test.js testCase1
- */
-
 import request from 'supertest';
 import app from '../../src/app.js';
 import { assertEqual, recordResult, executeTestCases } from '../helpers/testUtils.js';

@@ -1,13 +1,3 @@
-/**
- * API Test Module: Food Item & Menu Catalog (POST /api/v1/foods)
- * 
- * Uses Supertest to send REAL HTTP requests to the Express application:
- *   request(app).post('/api/v1/foods').send(...)
- * 
- * Run entire file: node tests/modules/06_foods.test.js
- * Or run single fn: node tests/modules/06_foods.test.js testCase1
- */
-
 import request from 'supertest';
 import app from '../../src/app.js';
 import { assertEqual, recordResult, executeTestCases } from '../helpers/testUtils.js';

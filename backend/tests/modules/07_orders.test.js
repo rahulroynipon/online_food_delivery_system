@@ -1,13 +1,3 @@
-/**
- * API Test Module: Order Placement & Cart (POST /api/v1/orders)
- * 
- * Uses Supertest to send REAL HTTP requests to the Express application:
- *   request(app).post('/api/v1/orders').send(...)
- * 
- * Run entire file: node tests/modules/07_orders.test.js
- * Or run single fn: node tests/modules/07_orders.test.js testCase2
- */
-
 import request from 'supertest';
 import app from '../../src/app.js';
 import { assertEqual, recordResult, executeTestCases } from '../helpers/testUtils.js';

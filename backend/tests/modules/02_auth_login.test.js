@@ -1,13 +1,3 @@
-/**
- * API Test Module: User Authentication / Login (POST /api/v1/auth/login)
- * 
- * Uses Supertest to send REAL HTTP requests to the Express application:
- *   request(app).post('/api/v1/auth/login').send(...)
- * 
- * Run entire file: node tests/modules/02_auth_login.test.js
- * Or run single fn: node tests/modules/02_auth_login.test.js testCase1
- */
-
 import request from 'supertest';
 import app from '../../src/app.js';
 import { assertEqual, recordResult, executeTestCases } from '../helpers/testUtils.js';

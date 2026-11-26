@@ -1,13 +1,3 @@
-/**
- * API Test Module: Customer Address Management (POST /api/v1/user-addresses)
- * 
- * Uses Supertest to send REAL HTTP requests to the Express application:
- *   request(app).post('/api/v1/user-addresses').send(...)
- * 
- * Run entire file: node tests/modules/05_user_addresses.test.js
- * Or run single fn: node tests/modules/05_user_addresses.test.js testCase4
- */
-
 import request from 'supertest';
 import app from '../../src/app.js';
 import { assertEqual, recordResult, executeTestCases } from '../helpers/testUtils.js';

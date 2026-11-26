@@ -1,12 +1,3 @@
-/**
- * API Test Module: Push Notifications & Alerts API
- * Route: GET / PUT /api/v1/notifications
- * 
- * Uses Supertest to send REAL HTTP requests to Express.
- * Run file: node tests/modules/14_notifications.test.js
- * Run single fn: node tests/modules/14_notifications.test.js testCase1
- */
-
 import request from 'supertest';
 import app from '../../src/app.js';
 import { assertEqual, recordResult, executeTestCases } from '../helpers/testUtils.js';

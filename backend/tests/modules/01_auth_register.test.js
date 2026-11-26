@@ -1,12 +1,3 @@
-/**
- * API Test Module: Customer Registration (POST /api/v1/auth/register)
- * 
- * Uses Supertest to send REAL HTTP requests to the Express application:
- *   request(app).post('/api/v1/auth/register').send(...)
- * 
- * Run entire file: node tests/modules/01_auth_register.test.js
- * Or run single fn: node tests/modules/01_auth_register.test.js testCase1
- */
 
 import request from 'supertest';
 import app from '../../src/app.js';

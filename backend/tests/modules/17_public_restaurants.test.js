@@ -1,12 +1,3 @@
-/**
- * API Test Module: Public Restaurants Discovery & Search API
- * Route: GET /api/v1/public/restaurants
- * 
- * Uses Supertest to send REAL HTTP requests to Express.
- * Run file: node tests/modules/17_public_restaurants.test.js
- * Run single fn: node tests/modules/17_public_restaurants.test.js testCase1
- */
-
 import request from 'supertest';
 import app from '../../src/app.js';
 import { assertEqual, recordResult, executeTestCases } from '../helpers/testUtils.js';

@@ -1,13 +1,3 @@
-/**
- * API Test Module: OTP Verification (POST /api/v1/auth/verify-otp)
- * 
- * Uses Supertest to send REAL HTTP requests to the Express application:
- *   request(app).post('/api/v1/auth/verify-otp').send(...)
- * 
- * Run entire file: node tests/modules/03_auth_otp.test.js
- * Or run single fn: node tests/modules/03_auth_otp.test.js testCase1
- */
-
 import request from 'supertest';
 import app from '../../src/app.js';
 import { assertEqual, recordResult, executeTestCases } from '../helpers/testUtils.js';

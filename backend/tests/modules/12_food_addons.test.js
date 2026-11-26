@@ -1,12 +1,3 @@
-/**
- * API Test Module: Food Addons & Extras API
- * Route: GET / POST /api/v1/addons
- * 
- * Uses Supertest to send REAL HTTP requests to Express.
- * Run file: node tests/modules/12_food_addons.test.js
- * Run single fn: node tests/modules/12_food_addons.test.js testCase1
- */
-
 import request from 'supertest';
 import app from '../../src/app.js';
 import { assertEqual, recordResult, executeTestCases } from '../helpers/testUtils.js';
